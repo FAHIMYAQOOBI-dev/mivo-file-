@@ -2,13 +2,13 @@
 
 **انتقال بی‌سیم فایل و مدیریت فایل برای اندروید**
 
-[⬇️ دانلود آخرین نسخه | Download](https://github.com/FAHIMYAQOOBI-dev/mivo-file-/releases/download/)
+[⬇️ دانلود آخرین نسخه | Download](https://github.com/FAHIMYAQOOBI-dev/mivo-file-/releases/tag/3.0.1)
 <div dir="rtl">
 
 میوو فایل گوشی شما را به سرور فایل محلی تبدیل می‌کند تا بدون کابل، فایل‌ها را بین گوشی و کامپیوتر جابه‌جا کنید.
 
 ## امکانات
-
+- امکان دسترسی به فایل های گوشی از کامپیوتر با FTP 
 - سرور FTP، FTPS، SFTP، وب و WebDAV روی Wi-Fi یا هات‌اسپات
 - مدیریت فایل: کپی، انتقال، تغییر نام، حذف و ZIP
 - اتصال به سرورهای FTP، FTPS و SFTP
